@@ -56,8 +56,6 @@ footer{background:var(--ink);color:#c3cff0;padding:56px 0 24px}footer a{text-dec
 footer .logo{color:#fff;margin-bottom:12px}footer p{font-size:15px;max-width:300px}
 footer .soc{justify-content:flex-start;margin:16px 0 0}footer .soc a{color:#fff;border-color:rgba(255,255,255,.25)}
 .copy{border-top:1px solid rgba(255,255,255,.14);margin-top:36px;padding-top:20px;font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-#chat{position:fixed;right:18px;bottom:18px;z-index:30;box-shadow:0 8px 24px rgba(31,91,255,.4)}
-#chat i{display:inline-block;width:9px;height:9px;border-radius:50%;background:#9fb0d9;margin-right:8px}#chat.on i{background:#4ade80}
 @media(max-width:760px){.cards,.fg{grid-template-columns:1fr}nav ul{gap:14px}}
 @media(prefers-reduced-motion:reduce){.track{animation:none;overflow:auto}html{scroll-behavior:auto}}
 
@@ -101,9 +99,47 @@ h1,h2,h3{letter-spacing:-.02em}
 .hc .btn{margin-top:8px;width:190px;padding:13px 0;font-size:16px;box-shadow:0 0 0 3px rgba(255,255,255,.95),0 10px 24px rgba(5,11,28,.45)}
 .hc.flow h1{color:var(--ink);text-shadow:none}.hc.flow .btn{box-shadow:0 8px 20px rgba(31,91,255,.35)}
 .tip{left:20px;top:200px;width:210px}.tip::after{left:24px;height:40px}
+
+.hc{left:490px;top:260px;width:300px}
+.hc .face{width:120px;height:120px}
+.hc h1{font-size:26px;margin:32px 0 0}
+.hc .soc a{width:40px;height:40px}
+.hc .btn{width:200px;padding:14px 0}
+.tip{left:10px;top:188px;width:140px}.tip::after{left:22px;height:56px}
+.guitar canvas{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 70px);mask-image:linear-gradient(90deg,transparent 0,#000 70px)}
+.tip{left:6px;width:125px;font-size:14px}.tip::after{left:20px}
+.tip{top:146px}.tip::after{height:98px}
+
+nav{background:linear-gradient(90deg,#0a1633,#12286b);border-bottom:1px solid rgba(255,255,255,.08);backdrop-filter:none;box-shadow:0 6px 24px rgba(10,22,51,.18)}
+nav .wrap{height:68px}nav ul{align-items:center;gap:30px}
+nav ul a:not(.btn){color:#c3cff0;font-weight:500;position:relative;padding:6px 0}
+nav ul a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:#4d7dff;transform:scaleX(0);transform-origin:left;transition:transform .25s}
+nav ul a:not(.btn):hover{color:#fff}nav ul a:not(.btn):hover::after{transform:scaleX(1)}
+.btn.nav-cta{padding:10px 20px;font-size:14px;box-shadow:none;color:#fff}nav ul a.btn:hover{color:#fff}
+.logo svg{width:40px;height:40px}
+.hero{background:radial-gradient(ellipse 75% 55% at 50% 18%,#dfe9ff,rgba(255,255,255,0)),linear-gradient(#fff,#eef3ff)}
+.hc{left:515px;top:266px}
+.hc .face{width:108px;height:108px}
+.hc h1{margin:30px 0 0;font-size:26px}
+.hc .soc{margin:14px 0 0;gap:14px}
+.hc .soc a{width:44px;height:44px;color:#fff;background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.55);backdrop-filter:blur(4px);box-shadow:0 6px 16px rgba(5,11,28,.35)}
+.hc .soc a svg{width:20px;height:20px}
+.hc .soc a:hover{background:#fff;color:var(--blue);border-color:#fff;transform:translateY(-3px)}
+.btn.cta,.hc .btn.cta{display:inline-flex;align-items:center;justify-content:center;gap:12px;width:auto;margin-top:20px;padding:8px 8px 8px 26px;font-size:16px;border-radius:999px;color:#fff;
+background:linear-gradient(135deg,#5b95ff,#1f5bff 55%,#1647d1);box-shadow:0 12px 30px rgba(31,91,255,.55),inset 0 1px 0 rgba(255,255,255,.4);animation:glow 3s ease-in-out infinite}
+.btn.cta:hover{background:linear-gradient(135deg,#7aaaff,#2f6bff 55%,#1b52e6);transform:translateY(-3px)}
+.btn.cta .arr{width:36px;height:36px;border-radius:50%;background:#fff;color:var(--blue);display:grid;place-items:center;transition:transform .25s}
+.btn.cta .arr svg{width:18px;height:18px}.btn.cta:hover .arr{transform:translateX(3px)}
+@keyframes glow{50%{box-shadow:0 14px 38px rgba(31,91,255,.8),inset 0 1px 0 rgba(255,255,255,.4)}}
+.hc.flow .soc a{color:var(--ink);background:#fff;border-color:var(--line);box-shadow:0 4px 12px rgba(10,22,51,.12)}
+.hc.flow .soc a:hover{background:var(--blue);color:#fff;border-color:var(--blue)}
+.hc.flow .btn.cta{margin-top:22px;box-shadow:0 12px 28px rgba(31,91,255,.4)}
+.hc.flow .face{width:120px;height:120px}
+@media(max-width:560px){.btn.nav-cta{display:none}nav ul{gap:18px}}
+@media(prefers-reduced-motion:reduce){.btn.cta{animation:none}}
 </style></head><body>
-<nav><div class="wrap"><a class="logo" href="#top" aria-label="Guitar lessons home"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="#0a1633"/><path d="M20 7c6.5 0 11 4 11 10 0 7-7 16-11 16s-11-9-11-16C9 11 13.5 7 20 7z" fill="#fff"/><path d="M13.5 19c1.5-4.5 3-4.5 4.5 0s3 4.5 4.5 0 3-4.5 4.5 0" fill="none" stroke="#b0651f" stroke-width="2" stroke-linecap="round"/></svg></a>
-<ul><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+<nav><div class="wrap"><a class="logo" href="#top" aria-label="Guitar lessons home"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="#1f5bff"/><path d="M20 7c6.5 0 11 4 11 10 0 7-7 16-11 16s-11-9-11-16C9 11 13.5 7 20 7z" fill="#fff"/><path d="M13.5 19c1.5-4.5 3-4.5 4.5 0s3 4.5 4.5 0 3-4.5 4.5 0" fill="none" stroke="#1f5bff" stroke-width="2" stroke-linecap="round"/></svg></a>
+<ul><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#contact">Contact</a></li><li><a class="btn nav-cta" href="https://calendly.com/team-elevate-rupali/new-meeting" target="_blank" rel="noopener">Book free demo</a></li></ul></div></nav>
 
 <header class="hero" id="top"><div class="stage" id="stage"><div class="guitar" id="guitar">
 <canvas id="strings" width="900" height="640" aria-label="Interactive acoustic guitar. Swipe across the strings to strum."></canvas>
@@ -116,7 +152,7 @@ h1,h2,h3{letter-spacing:-.02em}
 <a href="https://www.facebook.com/jaydeep.singh.16" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.5-3.2h-3.2V8.7c0-.9.4-1.7 1.8-1.7h1.5V4.2S15.5 4 14.3 4C11.8 4 10.2 5.5 10.2 8.2v2.6H7.5V14h2.7v8h3.3z"/></svg></a>
 <a href="https://tiktok.com/" aria-label="TikTok" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M16.6 2h-3.2v13.2a2.8 2.8 0 11-2.8-2.8c.3 0 .5 0 .8.1V9.2a6 6 0 105.2 5.9V8.7a7.3 7.3 0 004.2 1.3V6.8A4.3 4.3 0 0116.6 2z"/></svg></a>
 </div>
-<a class="btn" href="https://calendly.com/team-elevate-rupali/new-meeting" target="_blank" rel="noopener">Book free demo now</a>
+<a class="btn cta" href="https://calendly.com/team-elevate-rupali/new-meeting" target="_blank" rel="noopener">Book free demo now <span class="arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
 </div></div></div><div class="under" id="under"></div></header>
 
 <section class="about" id="about"><div class="wrap">
@@ -157,16 +193,15 @@ h1,h2,h3{letter-spacing:-.02em}
 <button class="btn" type="submit">Send</button><div id="msg" role="status"></div></form></div></section>
 
 <footer><div class="wrap"><div class="fg">
-<div><a class="logo" href="#top" aria-label="Guitar lessons home"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="#0a1633"/><path d="M20 7c6.5 0 11 4 11 10 0 7-7 16-11 16s-11-9-11-16C9 11 13.5 7 20 7z" fill="#fff"/><path d="M13.5 19c1.5-4.5 3-4.5 4.5 0s3 4.5 4.5 0 3-4.5 4.5 0" fill="none" stroke="#b0651f" stroke-width="2" stroke-linecap="round"/></svg></a>
+<div><a class="logo" href="#top" aria-label="Guitar lessons home"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="#1f5bff"/><path d="M20 7c6.5 0 11 4 11 10 0 7-7 16-11 16s-11-9-11-16C9 11 13.5 7 20 7z" fill="#fff"/><path d="M13.5 19c1.5-4.5 3-4.5 4.5 0s3 4.5 4.5 0 3-4.5 4.5 0" fill="none" stroke="#1f5bff" stroke-width="2" stroke-linecap="round"/></svg></a>
 <p>Online acoustic and electric guitar lessons in Hindi, Punjabi, English and French.</p>
 <div class="soc"><a href="https://www.instagram.com/jaydeep_sodhi/" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 015 5v10a5 5 0 01-5 5H7a5 5 0 01-5-5V7a5 5 0 015-5zm0 2a3 3 0 00-3 3v10a3 3 0 003 3h10a3 3 0 003-3V7a3 3 0 00-3-3H7zm5 3.500a4.5 4.5 0 110 9 4.5 4.5 0 010-9zm0 2a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM17.5 6a1 1 0 110 2 1 1 0 010-2z"/></svg></a>
 <a href="https://www.facebook.com/jaydeep.singh.16" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8h2.700l.5-3.200h-3.200V8.700c0-.9.4-1.7 1.8-1.700h1.500V4.200S15.5 4 14.3 4C11.8 4 10.2 5.5 10.2 8.200v2.600H7.500V14h2.700v8h3.300z"/></svg></a>
 <a href="https://tiktok.com/" aria-label="TikTok" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M16.6 2h-3.200v13.200a2.8 2.8 0 11-2.8-2.800c.3 0 .5 0 .8.100V9.200a6 6 0 105.2 5.900V8.700a7.3 7.3 0 004.2 1.300V6.800A4.3 4.3 0 0116.6 2z"/></svg></a></div></div>
 <div><h4>Explore</h4><ul><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#contact">Contact</a></li></ul></div>
-<div><h4>Lessons</h4><ul><li><a href="https://calendly.com/team-elevate-rupali/new-meeting" target="_blank" rel="noopener">Book free demo</a></li><li>$149 / month, 5 classes</li><li>Custom guitar build</li><li>Live chat 7 am to 10 pm PT</li></ul></div>
+<div><h4>Lessons</h4><ul><li><a href="https://calendly.com/team-elevate-rupali/new-meeting" target="_blank" rel="noopener">Book free demo</a></li><li>$149 / month, 5 classes</li><li>Custom guitar build</li></ul></div>
 </div><div class="copy"><span>&copy; 2026 Jaydeep Singh Sodhi. All rights reserved.</span><span>Hindi &bull; Punjabi &bull; English &bull; French</span></div></div></footer>
 
-<button class="btn" id="chat"><i></i><span>Chat</span></button>
 
 <script>
 // Gallery: add photo paths here, e.g. 'images/concert1.jpg'
@@ -200,9 +235,9 @@ if(r.ok){m.textContent='Thanks. Jaydeep will reply soon.';e.target.reset();setTo
 const DW=900,DH=640,X1=836,AX=320;let ac=null,mob=null;
 const notes=[82.41,110,146.83,196,246.94,329.63],th=[3.4,2.8,2.2,1.6,1.3,1.1],col=['#b9c6e0','#b9c6e0','#b9c6e0','#f2f6ff','#f2f6ff','#f2f6ff'];
 const S=notes.map(f=>({f,a:0,ph:0}));
-const sp=px=>13+4.5*px/X1,sy=(i,px)=>AX+(i-2.5)*sp(px);
+const sp=px=>14+5*px/X1,sy=(i,px)=>AX+(i-2.5)*sp(px);
 const XS=[];for(let px=0;px<X1;px+=8)XS.push(px);XS.push(X1);
-function size(){const W=st.clientWidth,s=Math.min(1,W/DW),r=(devicePixelRatio||1)*s,m=W<760;st.style.height=DH*s+'px';
+function size(){const W=st.clientWidth,s=Math.min(1.15,W/DW),r=(devicePixelRatio||1)*s,m=W<760;st.style.height=DH*s+'px';
 g.style.transform='translateX('+(W-DW*s)/2+'px) scale('+s+')';c.width=DW*r;c.height=DH*r;x.setTransform(r,0,0,r,0,0);
 if(m!==mob){mob=m;if(m){under.append(tip,hc)}else{g.append(tip,hc)}hc.classList.toggle('flow',m);tip.classList.toggle('flow',m)}}
 size();addEventListener('resize',size);
@@ -222,23 +257,23 @@ if(on&&last!==null)for(let i=0;i<6;i++){const a=sy(i,px);if((last-a)*(py-a)<0)pl
 st.addEventListener('pointerleave',()=>last=null);
 st.addEventListener('pointerdown',e=>{unlock();const[px,py]=pos(e);if(px>0&&px<X1)S.forEach((s,i)=>{if(Math.abs(py-sy(i,px))<9)pluck(i)})});
 function rr(a,b,w,h,r){x.beginPath();x.roundRect?x.roundRect(a,b,w,h,r):x.rect(a,b,w,h)}
-function body(){x.beginPath();x.moveTo(326,288);
-x.bezierCurveTo(350,285,372,160,460,155);x.bezierCurveTo(520,152,545,200,560,205);x.bezierCurveTo(580,208,590,48,700,46);x.bezierCurveTo(820,44,890,100,890,200);x.bezierCurveTo(892,250,892,290,892,320);
-x.bezierCurveTo(892,350,892,390,890,440);x.bezierCurveTo(890,540,820,596,700,594);x.bezierCurveTo(590,592,580,432,560,435);x.bezierCurveTo(545,440,520,488,460,485);x.bezierCurveTo(372,480,350,355,326,352);x.closePath()}
+function body(){x.beginPath();x.save();x.translate(70,0);x.scale(1.06,1);x.translate(-126,0);x.moveTo(126,292);
+x.bezierCurveTo(150,290,185,125,290,122);x.bezierCurveTo(350,120,390,168,425,170);x.bezierCurveTo(480,172,520,36,650,36);x.bezierCurveTo(790,36,890,100,890,200);x.bezierCurveTo(892,250,892,290,892,320);
+x.bezierCurveTo(892,350,892,390,890,440);x.bezierCurveTo(890,540,790,604,650,604);x.bezierCurveTo(520,604,480,468,425,470);x.bezierCurveTo(390,472,350,520,290,518);x.bezierCurveTo(185,515,150,350,126,348);x.closePath();x.restore()}
 const hw=px=>38+px*10/570;
 function trap(x2,pad){x.beginPath();x.moveTo(0,AX-hw(0)-pad);x.lineTo(x2,AX-hw(x2)-pad);x.lineTo(x2,AX+hw(x2)+pad);x.lineTo(0,AX+hw(0)+pad);x.closePath()}
-const FR=[40,112,180,244,304,360,413,462,508,551];
+const FR=[40,112,180,244,304,360,413,462,508];
 function guitar(){x.lineJoin='round';
 body();x.shadowColor='rgba(5,11,28,.35)';x.shadowBlur=28;x.shadowOffsetY=14;x.fillStyle='#10285f';x.fill();x.shadowColor='transparent';
-const gr=x.createRadialGradient(700,320,10,700,320,400);gr.addColorStop(0,'#2d56b8');gr.addColorStop(.4,'#1a3a8f');gr.addColorStop(.75,'#10285f');gr.addColorStop(1,'#091431');
+const gr=x.createRadialGradient(640,320,10,640,320,430);gr.addColorStop(0,'#2d56b8');gr.addColorStop(.4,'#1a3a8f');gr.addColorStop(.75,'#10285f');gr.addColorStop(1,'#091431');
 body();x.fillStyle=gr;x.fill();x.save();x.clip();
 x.strokeStyle='#e4ecff';x.lineWidth=9;x.stroke();
-const hl=x.createLinearGradient(340,60,760,600);hl.addColorStop(0,'rgba(255,255,255,.26)');hl.addColorStop(.5,'rgba(255,255,255,0)');hl.addColorStop(1,'rgba(0,0,0,.18)');x.fillStyle=hl;x.fillRect(0,0,DW,DH);x.restore();
+const hl=x.createLinearGradient(160,60,760,600);hl.addColorStop(0,'rgba(255,255,255,.26)');hl.addColorStop(.5,'rgba(255,255,255,0)');hl.addColorStop(1,'rgba(0,0,0,.18)');x.fillStyle=hl;x.fillRect(0,0,DW,DH);x.restore();
 body();x.strokeStyle='#040a1c';x.lineWidth=3;x.stroke();
-x.beginPath();x.arc(720,AX,62,0,7);x.fillStyle='#040a1c';x.fill();
-[[66,'#e4ecff',2],[71,'#1f5bff',3.5],[76,'#e4ecff',1.5]].forEach(([r,c2,w])=>{x.beginPath();x.arc(720,AX,r,0,7);x.strokeStyle=c2;x.lineWidth=w;x.stroke()});
-trap(576,6);x.fillStyle='#2a4fa8';x.fill();
-trap(572,0);const fg=x.createLinearGradient(0,0,572,0);fg.addColorStop(0,'#0c1840');fg.addColorStop(1,'#070e26');x.fillStyle=fg;x.fill();
+x.beginPath();x.arc(665,AX,60,0,7);x.fillStyle='#040a1c';x.fill();
+[[64,'#e4ecff',2],[69,'#1f5bff',3.5],[74,'#e4ecff',1.5]].forEach(([r,c2,w])=>{x.beginPath();x.arc(665,AX,r,0,7);x.strokeStyle=c2;x.lineWidth=w;x.stroke()});
+trap(554,6);x.fillStyle='#2a4fa8';x.fill();
+trap(550,0);const fg=x.createLinearGradient(0,0,550,0);fg.addColorStop(0,'#0c1840');fg.addColorStop(1,'#070e26');x.fillStyle=fg;x.fill();
 x.strokeStyle='#cfd8ee';x.lineWidth=2.5;FR.forEach(px=>{const h=hw(px);x.beginPath();x.moveTo(px,AX-h);x.lineTo(px,AX+h);x.stroke()});
 x.fillStyle='#dfe8ff';[146,274,386,485].forEach(px=>{x.beginPath();x.arc(px,AX,6,0,7);x.fill()});
 rr(812,AX-58,30,116,8);x.fillStyle='#040a1c';x.fill();x.strokeStyle='rgba(255,255,255,.2)';x.lineWidth=1.5;x.stroke();
@@ -250,18 +285,10 @@ const path=o=>{x.beginPath();XS.forEach((px,k)=>{const u=px/X1;const y=sy(i,px)+
 path(1.5);x.strokeStyle='rgba(0,0,0,.4)';x.lineWidth=th[i]+1;x.stroke();path(0);x.strokeStyle=col[i];x.lineWidth=th[i];x.stroke()});
 requestAnimationFrame(draw)}draw();})();
 
-// Live chat (Tawk.to), open 7am to 10pm Pacific
-var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
-function chatOpen(){const h=+new Intl.DateTimeFormat('en-US',{hour:'numeric',hour12:false,timeZone:'America/Los_Angeles'}).format(new Date())%24;return h>=7&&h<22}
-const cb=document.getElementById('chat');
-function paint(){const o=chatOpen();cb.classList.toggle('on',o);cb.querySelector('span').textContent=o?'Live chat':'Chat offline, message us'}
-paint();setInterval(paint,60000);
-Tawk_API.onLoad=function(){Tawk_API.hideWidget()};Tawk_API.onChatMinimized=function(){Tawk_API.hideWidget()};
-cb.onclick=function(){if(chatOpen()&&Tawk_API.showWidget){Tawk_API.showWidget();Tawk_API.maximize()}
-else{setTopic('After-hours chat question','Sent outside chat hours (7am to 10pm PT)');document.getElementById('contact').scrollIntoView({behavior:'smooth'});document.querySelector('#f input[name=name]').focus({preventScroll:true})}};
 </script>
 <!--Start of Tawk.to Script-->
 <script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
 (function(){
 var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
 s1.async=true;
